@@ -1,0 +1,6 @@
+{
+  "name": "Giro Drive",
+  "description": "Plataforma inteligente para gestão de motoristas de aplicativo e entregadores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
